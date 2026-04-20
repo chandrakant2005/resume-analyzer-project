@@ -1,0 +1,71 @@
+.fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Glassmorphism Card */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Upload Box */
+
+.upload-box {
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.upload-box:hover {
+  transform: scale(1.02);
+}
+
+/* Score */
+
+.score-section {
+  text-align: center;
+}
+
+.circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.inner-circle {
+  width: 130px;
+  height: 130px;
+  background-color: #0f172a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+
+@media (max-width:768px) {
+
+  .glass-card{
+    padding:20px;
+  }
+
+  .circle{
+    width:150px;
+    height:150px;
+  }
+
+}
